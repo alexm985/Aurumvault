@@ -1,0 +1,7 @@
+{
+  "name": "Aurum Vault - Gold & Silver Savings",
+  "description": "A premium subscription-based precious metals e-commerce platform that allows users to save for gold and silver coins through flexible installment plans with live spot pricing logic.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
